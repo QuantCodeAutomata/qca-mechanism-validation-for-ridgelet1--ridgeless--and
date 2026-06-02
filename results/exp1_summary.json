@@ -1,0 +1,10 @@
+{
+  "n_replications": 3,
+  "fraction_machine_interpolation_ridgelet1_N>T": 1.0,
+  "fraction_machine_interpolation_ridgeless_N>T": 0.0,
+  "mean_dist_to_exact_zvp_ridgelet1_N>T": 1.241061481863555e-07,
+  "mean_cos_to_exact_zvp_ridgelet1_N>T": 0.9999999999999618,
+  "mean_isv_ridgeless_N>T": 0.46070545055589857,
+  "mean_isv_ridgelet1_N<T": 0.2408936105533502,
+  "mean_isv_ridgeless_N<T": 0.2408936105533499
+}

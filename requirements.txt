@@ -1,0 +1,11 @@
+numpy>=1.26
+scipy>=1.14
+pandas>=2.2
+matplotlib
+seaborn
+scikit-learn>=1.5
+skfolio>=0.1
+pytest
+pyarrow
+yfinance
+massive
